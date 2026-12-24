@@ -171,7 +171,7 @@ jobs:
         if: github.event_name == 'release'
 
       - name: Attach artifacts to GitHub release
-        uses: softprops/action-gh-release@v1
+        uses: softprops/action-gh-release@v3
         with:
           files: ${{ env.GITHUB_ARTIFACTS }}/*
         env:
